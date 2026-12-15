@@ -1,352 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reisya Okan Diar Arsyandi | Data Analyst</title>
+  <meta name="description" content="Portfolio of Reisya Okan Diar Arsyandi, Data Staff at PT Relasi Digital Marketing and Informatics student in Magelang, Indonesia. Spreadsheet, Looker Studio, SQL and Python work with real findings.">
+  <meta property="og:title" content="Reisya Okan Diar Arsyandi | Data Analyst">
+  <meta property="og:description" content="Data Staff at PT Relasi Digital Marketing. Spreadsheet, Looker Studio, SQL and Python work with real findings.">
+  <meta property="og:image" content="assets/img/reisya.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1C1813">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
-      crossorigin="anonymous"/>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top">Reisya Okan</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-small" href="assets/Reisya-Okan-Diar-Arsyandi-CV.pdf" download>Download CV</a>
+    </div>
+  </header>
 
-    <!-- Bootstrap Icon -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    
-    <!-- AOS -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-
-    <!-- My CSS -->
-    <link rel="stylesheet" href="style.css" />
-
-    <title>My Portofolio | Reisya Okan Diar Arsyandi</title>
-  </head>
-  <body id="home">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-success shadow-sm fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="#">Reisya Okan Diar Arsyandi</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#projects">My Favorite Club</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact Me</a>
-            </li>
-          </ul>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero-stage" id="top">
+      <!-- Warm stage light that follows the pointer, like the light in the portrait -->
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="hero wrap">
+        <div class="hero-text">
+          <p class="status"><span class="pulse" aria-hidden="true"></span>Junior Data Analyst</p>
+          <h1 aria-label="Reisya Okan Diar Arsyandi">
+            <span class="line" aria-hidden="true"><span>Reisya Okan</span></span>
+            <span class="line" aria-hidden="true"><span>Diar Arsyandi</span></span>
+          </h1>
+          <p class="hero-lede">I study data so a business can act on it. I clean messy tables, find the numbers that move, and explain them in plain words.</p>
+          <p class="hero-status">I work on the data team at Redigma in Magelang and study Informatics at Universitas Muhammadiyah Magelang, Indonesia.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#work">See my work</a>
+            <a class="btn btn-ghost" href="assets/Reisya-Okan-Diar-Arsyandi-CV.pdf" download>Download CV</a>
+          </div>
         </div>
+        <figure class="portrait">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="assets/img/reisya-round.webp" type="image/webp">
+              <img src="assets/img/reisya-round.jpg" width="800" height="800" alt="Portrait of Reisya Okan Diar Arsyandi in front of a dark gold curtain">
+            </picture>
+          </div>
+        </figure>
       </div>
-    </nav>
-    <!-- End Navbar -->
-
-    <!-- Jumbroton -->
-    <section class="jumbotron text-center">
-      <img
-        src="img/profil.jpg"
-        alt="Reisya Okan"
-        width="200"
-        class="rounded-circle img-thumbnail"
-      />
-      <h1 class="display-4">Reisya Okan Diar Arsyandi</h1>
-      <p class="lead"></p>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,160L34.3,144C68.6,128,137,96,206,90.7C274.3,85,343,107,411,128C480,149,549,171,617,170.7C685.7,171,754,149,823,122.7C891.4,96,960,64,1029,69.3C1097.1,75,1166,117,1234,144C1302.9,171,1371,181,1406,186.7L1440,192L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"
-        ></path>
-      </svg>
+      <a class="scroll-cue" href="#experience" aria-label="Scroll to my experience"><span></span></a>
     </section>
-    <!-- End Jumbroton -->
+
+    <!-- Experience -->
+    <section class="exp wrap" id="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title">Experience</h2>
+      <p class="exp-company">PT Relasi Digital Marketing (Redigma), Magelang</p>
+      <ol class="roles">
+        <li class="role role-now">
+          <div class="role-when">
+            <p class="role-dates"><span class="pulse" aria-hidden="true"></span>Oct 2026 to now</p>
+            <p class="role-type">Full-time</p>
+          </div>
+          <div class="role-what">
+            <h3>Data Staff</h3>
+            <p class="tools">Google Sheets, Looker Studio, SQL</p>
+            <p>I joined the data team full-time on 13 October 2026, three days after my internship ended.</p>
+          </div>
+        </li>
+        <li class="role">
+          <div class="role-when">
+            <p class="role-dates">Aug to Oct 2026</p>
+            <p class="role-type">Internship, 2 months</p>
+          </div>
+          <div class="role-what">
+            <h3>Data &amp; IT Intern</h3>
+            <p class="tools">Google Sheets, Looker Studio, Google Apps Script</p>
+            <ul class="findings">
+              <li>Compared TikTok Shop sales typed in by hand with the TikTok API data, found orders missing from the manual input, and switched the head office&rsquo;s monthly revenue dashboard to the API data.</li>
+              <li>Built dashboards in Google Sheets and Looker Studio: CRM revenue on TikTok for today, this month and last month, daily live-selling performance, and a 2026 partner dashboard that compares partners by day, product and platform.</li>
+              <li>Built spreadsheet systems other teams use: internship applications for Human Capital, the quarterly team appreciation subsidy, and a scorecard that turns supervisors&rsquo; daily ratings of live hosts into weekly and monthly report cards.</li>
+              <li>Fixed Google Apps Script automations so a customer database, a delivery tracking sheet and an RFM analysis count successful orders only.</li>
+              <li>Reviewed TikTok daily reports from January to August 2026 and prepared the August figures for the company&rsquo;s monthly meeting.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Featured case study -->
+    <section class="case" id="work" aria-labelledby="case-title">
+      <div class="wrap">
+        <p class="case-kicker">Featured project, Python</p>
+        <h2 id="case-title">Holiday discounts in an e&#8209;commerce store</h2>
+        <p class="case-lede">An online store sold <strong class="mark">70.6% more per month</strong> in November and December than in the rest of the year. Profit per month grew only <strong class="mark">11.1%</strong>. I traced the gap to discounts.</p>
+
+        <dl class="facts">
+          <div><dt>Orders analysed</dt><dd><span data-count="138116">138,116</span></dd></div>
+          <div><dt>Countries</dt><dd><span data-count="7">7</span></dd></div>
+          <div><dt>Period</dt><dd>2021&ndash;2025</dd></div>
+          <div><dt>Discount vs. margin</dt><dd>r = <span data-count="-0.70" data-decimals="2">&minus;0.70</span></dd></div>
+        </dl>
+
+        <figure class="chart" id="chart-season" aria-labelledby="chart-season-title">
+          <figcaption>
+            <h3 id="chart-season-title">Profit margin and discount rate by month, 2021 to 2025 combined</h3>
+            <p>Completed orders only. Hover or use the arrow keys to read each month.</p>
+            <ul class="legend">
+              <li><span class="swatch" style="--c: var(--series-1)"></span>Discount rate</li>
+              <li><span class="swatch" style="--c: var(--series-2)"></span>Profit margin</li>
+            </ul>
+          </figcaption>
+          <div class="plot" tabindex="0" role="img" aria-label="Line chart. From January to June the discount rate sits near 11% and profit margin near 47%. In July discount rises to 24.3% and margin drops to 38%. In November and December discount reaches 33.5% and 33.3% while margin falls to 29.5% and 29.8%."></div>
+          <details class="table-view">
+            <summary>Show the data as a table</summary>
+            <table>
+              <thead><tr><th scope="col">Month</th><th scope="col">Discount rate</th><th scope="col">Profit margin</th></tr></thead>
+              <tbody>
+                <tr><td>Jan</td><td>11.3%</td><td>46.7%</td></tr>
+                <tr><td>Feb</td><td>11.3%</td><td>46.5%</td></tr>
+                <tr><td>Mar</td><td>11.2%</td><td>46.6%</td></tr>
+                <tr><td>Apr</td><td>11.2%</td><td>47.0%</td></tr>
+                <tr><td>May</td><td>11.2%</td><td>46.9%</td></tr>
+                <tr><td>Jun</td><td>11.2%</td><td>46.8%</td></tr>
+                <tr><td>Jul</td><td>24.3%</td><td>38.0%</td></tr>
+                <tr><td>Aug</td><td>11.2%</td><td>46.7%</td></tr>
+                <tr><td>Sep</td><td>16.3%</td><td>43.7%</td></tr>
+                <tr><td>Oct</td><td>11.2%</td><td>46.7%</td></tr>
+                <tr><td>Nov</td><td>33.5%</td><td>29.5%</td></tr>
+                <tr><td>Dec</td><td>33.3%</td><td>29.8%</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </figure>
+
+        <div class="case-body">
+          <ol class="steps">
+            <li>
+              <h3>Question</h3>
+              <p>Do discounts raise sales without eating into profit?</p>
+            </li>
+            <li>
+              <h3>Data</h3>
+              <p>138,116 orders from a public <a href="https://www.kaggle.com/datasets/datascikhan/e-commerce-sales-and-customer-analytics">Kaggle dataset</a>, covering 7 countries and 4 sales channels from 2021 to 2025.</p>
+            </li>
+            <li>
+              <h3>Cleaning</h3>
+              <p>I dropped personal fields, fixed data types and dates, and kept completed orders for sales and profit. Returns and cancellations (12.9% of orders) got their own measure.</p>
+            </li>
+            <li>
+              <h3>Analysis</h3>
+              <p>I used pandas for descriptive statistics, correlation and a seasonal comparison, then built a Streamlit dashboard with six Plotly charts and filters for year, country and channel.</p>
+            </li>
+            <li>
+              <h3>Recommendation</h3>
+              <p>Cap the holiday discount. Orders discounted more than 30% keep a median margin of 26.9%, about half of what orders at 10% or less keep.</p>
+            </li>
+          </ol>
+
+          <figure class="chart chart-narrow" id="chart-bands" aria-labelledby="chart-bands-title">
+            <figcaption>
+              <h3 id="chart-bands-title">Median profit margin per order, by discount band</h3>
+              <p>113,559 completed orders.</p>
+            </figcaption>
+            <div class="plot" tabindex="0" role="img" aria-label="Bar chart. Median profit margin is 51.1% for orders discounted 0 to 10%, 46.9% for 10 to 20%, 40.6% for 20 to 30%, and 26.9% for orders discounted more than 30%."></div>
+            <details class="table-view">
+              <summary>Show the data as a table</summary>
+              <table>
+                <thead><tr><th scope="col">Discount</th><th scope="col">Median margin</th><th scope="col">Orders</th></tr></thead>
+                <tbody>
+                  <tr><td>0 to 10%</td><td>51.1%</td><td>33,125</td></tr>
+                  <tr><td>10 to 20%</td><td>46.9%</td><td>46,398</td></tr>
+                  <tr><td>20 to 30%</td><td>40.6%</td><td>16,752</td></tr>
+                  <tr><td>Over 30%</td><td>26.9%</td><td>17,284</td></tr>
+                </tbody>
+              </table>
+            </details>
+          </figure>
+        </div>
+
+        <p class="caveat">Limits: the dataset shows signs of being simulated, so read these findings as practice rather than market evidence. The correlation also does not prove that discounts caused the lower margin.</p>
+
+        <figure class="screenshot">
+          <img src="assets/img/ecommerce-dashboard.jpg" width="1600" height="1471" loading="lazy" alt="Screenshot of the Streamlit dashboard: six KPI tiles, filters for year, country and channel, and six charts on sales trend, country, order value, discount versus margin, segment margin and seasonality.">
+          <figcaption>The dashboard I built in Streamlit. Labels are in Indonesian because I wrote it for a statistics course.</figcaption>
+        </figure>
+
+        <p class="case-links">
+          <a href="https://github.com/reisyyy4/dashboard-ecommerce">Read the code on GitHub</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- More projects -->
+    <section class="more wrap" aria-labelledby="more-title">
+      <h2 id="more-title">More projects</h2>
+
+      <article class="project">
+        <header class="project-head">
+          <h3>What Netflix added, 2015 to 2021</h3>
+          <p class="tools">Excel, Google Sheets</p>
+        </header>
+        <div class="project-body">
+          <div class="project-text">
+            <p>An exploratory analysis of 8,807 Netflix movies and TV shows. I fixed missing values, duplicates and inconsistent entries, then broke the catalogue down by type, country, rating, genre and the year each title arrived.</p>
+            <ul class="findings">
+              <li>Movies make up 70% of the catalogue: 6,131 movies against 2,676 shows.</li>
+              <li>Netflix added the most titles in 2019 (2,016). TV shows grew from 25% of new titles in 2018 to 34% in 2021.</li>
+              <li>The United States leads with 3,689 titles. India comes second with 1,046.</li>
+              <li>Two in three TV shows (67%) never got past one season. The median movie runs 98 minutes.</li>
+            </ul>
+          </div>
+          <figure class="chart" id="chart-netflix" aria-labelledby="chart-netflix-title">
+            <figcaption>
+              <h3 id="chart-netflix-title">Titles added to Netflix per year, by type</h3>
+              <p>2021 covers January to 25 September only.</p>
+              <ul class="legend">
+                <li><span class="swatch" style="--c: var(--series-1)"></span>Movies</li>
+                <li><span class="swatch" style="--c: var(--series-2)"></span>TV shows</li>
+              </ul>
+            </figcaption>
+            <div class="plot" tabindex="0" role="img" aria-label="Line chart of titles added per year. Movies: 56 in 2015, 253 in 2016, 838 in 2017, 1,237 in 2018, 1,424 in 2019, 1,284 in 2020 and 993 in 2021 up to September. TV shows: 26, 176, 349, 412, 592, 595 and 505."></div>
+            <details class="table-view">
+              <summary>Show the data as a table</summary>
+              <table>
+                <thead><tr><th scope="col">Year</th><th scope="col">Movies</th><th scope="col">TV shows</th></tr></thead>
+                <tbody>
+                  <tr><td>2015</td><td>56</td><td>26</td></tr>
+                  <tr><td>2016</td><td>253</td><td>176</td></tr>
+                  <tr><td>2017</td><td>838</td><td>349</td></tr>
+                  <tr><td>2018</td><td>1,237</td><td>412</td></tr>
+                  <tr><td>2019</td><td>1,424</td><td>592</td></tr>
+                  <tr><td>2020</td><td>1,284</td><td>595</td></tr>
+                  <tr><td>2021 (to Sep)</td><td>993</td><td>505</td></tr>
+                </tbody>
+              </table>
+            </details>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <header class="project-head">
+          <h3>Classifying runners by pace</h3>
+          <p class="tools">Python, pandas, scikit-learn, Google Colab</p>
+        </header>
+        <div class="project-body project-body-single">
+          <div class="project-text">
+            <p>I run, so I picked a Kaggle dataset of running activities. After cleaning and exploring pace and speed, I grouped runners into four levels (Elite, Advanced, Intermediate and Beginner) and trained a Random Forest classifier to predict the level. I evaluated the model on how well it told the four levels apart and charted how the variables relate to each other.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <header class="project-head">
+          <h3>DataQuest, my practice app</h3>
+          <p class="tools">React, TypeScript, SQL in the browser</p>
+        </header>
+        <div class="project-body project-body-single">
+          <div class="project-text">
+            <p>To practise every day, I built my own learning app. It runs SQL, spreadsheet formulas and Python in the browser, schedules reviews of questions I got wrong, and ends each module with a case study. It is private for now.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Toolkit -->
+    <section class="toolkit wrap" aria-labelledby="toolkit-title">
+      <h2 id="toolkit-title">Tools I use</h2>
+      <dl class="tool-list">
+        <div><dt>Python</dt><dd>pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit</dd></div>
+        <div><dt>SQL</dt><dd>MySQL, joins, aggregation, subqueries</dd></div>
+        <div><dt>Spreadsheets</dt><dd>Microsoft Excel, Google Sheets, Google Apps Script</dd></div>
+        <div><dt>Dashboards</dt><dd>Looker Studio (formerly Data Studio)</dd></div>
+        <div><dt>Machine learning</dt><dd>scikit-learn, classification, Random Forest, model evaluation</dd></div>
+        <div><dt>Workflow</dt><dd>Google Colab, VS Code, Git, GitHub</dd></div>
+      </dl>
+    </section>
+
+    <!-- Certificates -->
+    <section class="certs wrap" id="certificates" aria-labelledby="certs-title">
+      <h2 id="certs-title">Certificates</h2>
+      <table class="cert-table">
+        <thead>
+          <tr><th scope="col">Course</th><th scope="col">Issuer</th><th scope="col">Date</th><th scope="col"><span class="sr-only">Links</span></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Google Sheets</th>
+            <td>Google Cloud, via Coursera</td>
+            <td>Nov 2026</td>
+            <td class="cert-links"><a href="https://coursera.org/verify/KKR07GZEQUWS">Verify</a> <a href="assets/certificates/coursera-google-sheets.pdf">View</a></td>
+          </tr>
+          <tr>
+            <th scope="row">SQL (Basic)</th>
+            <td>HackerRank</td>
+            <td>Aug 2026</td>
+            <td class="cert-links"><a href="assets/certificates/hackerrank-sql-basic.pdf">View</a></td>
+          </tr>
+          <tr>
+            <th scope="row">Understanding Data</th>
+            <td>MySkill</td>
+            <td>Dec 2025</td>
+            <td class="cert-links"><a href="assets/certificates/myskill-understanding-data.pdf">View</a></td>
+          </tr>
+          <tr>
+            <th scope="row">AI Fundamentals <span class="orig">(Belajar Dasar AI)</span></th>
+            <td>Dicoding</td>
+            <td>Dec 2025</td>
+            <td class="cert-links"><a href="https://www.dicoding.com/certificates/98XWOJJK9ZM3">Verify</a> <a href="assets/certificates/dicoding-ai-basics.pdf">View</a></td>
+          </tr>
+          <tr>
+            <th scope="row">Intro to Programming</th>
+            <td>Kaggle Learn</td>
+            <td>Sep 2025</td>
+            <td class="cert-links"><a href="assets/certificates/kaggle-intro-to-programming.jpg">View</a></td>
+          </tr>
+          <tr>
+            <th scope="row">SQL Fundamentals <span class="orig">(Belajar Dasar SQL)</span></th>
+            <td>Dicoding</td>
+            <td>Nov 2024</td>
+            <td class="cert-links"><a href="https://www.dicoding.com/certificates/GRX540JN2P0M">Verify</a> <a href="assets/certificates/dicoding-sql-basics.pdf">View</a></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="also">I also attended the international seminar <a href="assets/certificates/csice-seminar-participation.pdf">IndoCircularWaste: Circular Economy to Minimize Waste Challenges in Indonesia</a>, hosted by CSICE at Universitas Muhammadiyah Magelang, in September 2025.</p>
+    </section>
 
     <!-- About -->
-    <section id="about">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col" data-aos="zoom-in" data-aos-duration="500">
-            <h2>About Me</h2>
-          </div>
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I study Informatics at Universitas Muhammadiyah Magelang in Central Java. Statistics, databases, data mining and machine learning taught me the methods. Class projects taught me that most of the work happens before the first chart, in the cleaning.</p>
+          <p>Since August 2026 I have worked with real business data at PT Relasi Digital Marketing, first as an intern and now as full-time Data Staff, while I finish my seventh semester. I read and write English and Indonesian.</p>
         </div>
-        <div class="row justify-content-center fs-5 text-center">
-          <div class="col-md-4" data-aos="fade-right" data-aos-duration="1000">
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci
-              fugit voluptates magnam architecto voluptatem nam eaque sunt esse
-              cumque nobis.
-            </p>
-          </div>
-          <div class="col-md-4" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo
-              eligendi ullam dolorem non pariatur vel.
-            </p>
-          </div>
-        </div>
+        <dl class="edu">
+          <div><dt>Degree</dt><dd>Bachelor of Informatics, 2023 to present (7th semester)</dd></div>
+          <div><dt>University</dt><dd>Universitas Muhammadiyah Magelang</dd></div>
+          <div><dt>GPA</dt><dd>3.62 out of 4.00</dd></div>
+          <div><dt>Relevant courses</dt><dd>Statistics, Databases I and II, Data Mining, Data Structures, Artificial Intelligence, Machine Learning</dd></div>
+        </dl>
       </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#bcf3e1"
-          fill-opacity="1"
-          d="M0,224L48,202.7C96,181,192,139,288,117.3C384,96,480,96,576,122.7C672,149,768,203,864,224C960,245,1056,235,1152,202.7C1248,171,1344,117,1392,90.7L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-        ></path>
-      </svg>
     </section>
-    <!-- End About -->
-
-    <!-- Project -->
-    <section id="projects">
-      <div class="container">
-        <div class="row mb-3">
-          <div class="col text-center" data-aos="zoom-in" data-aos-duration="500">
-            <h2>My Favorite Club</h2>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-4 mb-3">
-            <div class="card" data-aos="flip-left" data-aos-duration="500">
-              <img
-                src="img/project/1.jpg"
-                class="card-img-top"
-                alt="Manchester United FC"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card" data-aos="flip-left" data-aos-duration="500" data-aos-delay="100">
-              <img
-                src="img/project/2.jpg"
-                class="card-img-top"
-                alt="Manchester United FC"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card" data-aos="flip-left" data-aos-duration="500" data-aos-delay="200">
-              <img
-                src="img/project/3.jpg"
-                class="card-img-top"
-                alt="Manchester United FC"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card" data-aos="flip-left"data-aos-duration="500" data-aos-delay="300">
-              <img
-                src="img/project/4.jpg"
-                class="card-img-top"
-                alt="Manchester United FC"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card" data-aos="flip-left" data-aos-duration="500" data-aos-delay="400">
-              <img
-                src="img/project/5.jpg"
-                class="card-img-top"
-                alt="Manchester United FC"
-              />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up
-                  the bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,128L30,154.7C60,181,120,235,180,250.7C240,267,300,245,360,202.7C420,160,480,96,540,74.7C600,53,660,75,720,106.7C780,139,840,181,900,208C960,235,1020,245,1080,213.3C1140,181,1200,107,1260,96C1320,85,1380,139,1410,165.3L1440,192L1440,320L1410,320C1380,320,1320,320,1260,320C1200,320,1140,320,1080,320C1020,320,960,320,900,320C840,320,780,320,720,320C660,320,600,320,540,320C480,320,420,320,360,320C300,320,240,320,180,320C120,320,60,320,30,320L0,320Z"
-        ></path>
-      </svg>
-    </section>
-    <!-- End Project -->
-
-    <!-- Gallery -->
-     <section id="gallery">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2>Gallery</h2>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-3">
-            <a href="#">
-              <img src="img/gallery/1.jpg" alt="Gambar 1" class="img-fluid gallery-img">
-            </a>
-          </div>
-          <div class="col-md-3">
-            <a href="#">
-              <img src="img/gallery/2.jpg" alt="Gambar 2" class="img-fluid gallery-img">
-            </a>
-          </div>
-          <div class="col-md-3">
-            <a href="#">
-              <img src="img/gallery/3.jpg" alt="Gambar 3" class="img-fluid gallery-img">
-            </a>
-          </div>
-          <div class="col-md-3">
-            <a href="#">
-              <img src="img/gallery/4.jpg" alt="Gambar 4" class="img-fluid gallery-img">
-            </a>
-          </div>
-        </div>
-      </div>
-     </section>
-    <!-- End Gallery -->
 
     <!-- Contact -->
-    <section id="contact">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2>Contact Me</h2>
-          </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Get in touch</h2>
+        <p class="contact-lede">Have a question about my work or a dataset that needs a look? Email reaches me fastest.</p>
+        <div class="contact-mail-row">
+          <p class="contact-mail"><a href="mailto:reisyaokan@gmail.com">reisyaokan@gmail.com</a></p>
+          <button class="btn btn-ghost btn-small copy-btn" type="button" data-copy="reisyaokan@gmail.com">Copy email</button>
+          <span class="copy-status sr-only" role="status" aria-live="polite"></span>
         </div>
-        <div class="row justify-content-center">
-          <div class="col-md-6">
-            <div class="alert alert-success alert-dismissible fade show d-none my-alert" role="alert">
-              <strong>Terima Kasih</strong> Pesan Anda Sudah Kami Terima.
-              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-            </div>
-            <form name="reisyaokan-contact-form">
-              <div class="mb-3">
-                <label for="name" class="form-label">Nama Lengkap</label>
-                <input type="text" class="form-control" id="name" aria-describedby="name" name="nama">
-              </div>
-              <div class="mb-3">
-                <label for="email" class="form-label">Email address</label>
-                <input type="email" class="form-control" id="email" aria-describedby="emai" name="email">
-              </div>
-              <div class="mb-3">
-                <label for="pesan" class="form-label">Pesan</label>
-                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" name="pesan"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-kirim">Kirim</button>
-              <button class="btn btn-primary btn-loading d-none" type="button" disabled>
-                <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
-                Loading...
-              </button>
-            </form>
-          </div>
-        </div>
+        <ul class="contact-links">
+          <li><a href="https://www.linkedin.com/in/reisya-okan-diar-arsyandi-11a9033a0">LinkedIn</a></li>
+          <li><a href="https://github.com/reisyyy4">GitHub</a></li>
+          <li><a href="assets/Reisya-Okan-Diar-Arsyandi-CV.pdf" download>Download CV (PDF)</a></li>
+        </ul>
       </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path fill="#198754" fill-opacity="1" d="M0,160L40,154.7C80,149,160,139,240,117.3C320,96,400,64,480,69.3C560,75,640,117,720,133.3C800,149,880,139,960,122.7C1040,107,1120,85,1200,69.3C1280,53,1360,43,1400,37.3L1440,32L1440,320L1400,320C1360,320,1280,320,1200,320C1120,320,1040,320,960,320C880,320,800,320,720,320C640,320,560,320,480,320C400,320,320,320,240,320C160,320,80,320,40,320L0,320Z"></path>
-      </svg>
     </section>
-    <!-- End Contact -->
+  </main>
 
-    <!-- Footer -->
-     <footer class="bg-success text-white text-center pb-5">
-      <p>Created with <i class="bi bi-suit-heart-fill text-danger" ></i> by <a href="https://www.instagram.com/fourletter7/" class="text-white fw-bold">Reisya Okan Diar Arsyandi</a></p>
-     </footer>
-    <!-- End Footer -->
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>&copy; 2026 Reisya Okan Diar Arsyandi. Magelang, Indonesia.</p>
+    </div>
+  </footer>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
-      crossorigin="anonymous"
-    ></script>
-
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      const galleryImage = document.querySelectorAll('.gallery-img');
-
-      galleryImage.forEach((img, i)=>{
-        img.dataset.aos = 'fade-down';
-        img.dataset.aosDelay = i * 100;
-        img.dataset.aosDurtion = 1000;
-      })
-
-      AOS.init({
-        once: true,
-      });
-    </script>
-
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
-    <script>
-      gsap.registerPlugin(TextPlugin);
-      gsap.to('.lead', { duration: 1.5, delay: 1, text: 'Run | Hiking' });
-      gsap.from('.jumbotron img', { duration: 1, rotateY: 180, opacity: 0 });
-      gsap.from('.display-4', { duration: 1, x: -50, opacity: 0, delay: 0.5, ease: 'back'});
-    </script>
-
-    <script>
-      const scriptURL = 'https://script.google.com/macros/s/AKfycbzzVEWlFODokn2dKiwATBXBC7Q15yOVZxAkqwwUhPdJabbCumKfErCnqd1i-jyQvwkjgQ/exec'
-      const form = document.forms['reisyaokan-contact-form'];
-      const btnKirim = document.querySelector('.btn-kirim');
-      const btnLoading = document.querySelector('.btn-loading');
-      const myAlert = document.querySelector('.my-alert');
-    
-      form.addEventListener('submit', e => {
-        e.preventDefault();
-        // Ketika tombol submit diklik 
-        // Tampilkan tombol loading, hilangkan tombol kirim
-        btnLoading.classList.toggle('d-none');
-        btnKirim.classList.toggle('d-none');
-        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-          .then(response => {
-             // Tampilkan tombol kirim, hilangkan tombol loading
-            btnLoading.classList.toggle('d-none');
-            btnKirim.classList.toggle('d-none');
-            // Tampilkan Alert
-            myAlert.classList.toggle('d-none');
-            // Reset Formnya
-            form.reset();
-            console.log('Success!', response)
-          })
-          .catch(error => console.error('Error!', error.message))
-      })
-    </script>
-  </body>
+  <a class="to-top" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</body>
 </html>
